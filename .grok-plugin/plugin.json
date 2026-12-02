@@ -1,7 +1,7 @@
 {
   "name": "tabularia",
-  "description": "Read and revise your book, article, or screenplay in Tabularia, the writing studio, with changes in drafts you review and merge when you choose.",
-  "version": "1.0.0",
+  "description": "Read and revise novels, nonfiction, articles, and scripts in Tabularia with Grok: developmental reads, continuity checks, line edits, synopses, and screenplay coverage, with changes in drafts you review and merge as you choose.",
+  "version": "1.0.1",
   "author": {
     "name": "Mackley Studios",
     "url": "https://tabularia.app"

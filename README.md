@@ -1,6 +1,6 @@
 # Tabularia for Grok Build
 
-Use [Tabularia](https://tabularia.app), the writing studio, from Grok Build. The plugin connects Grok Build's agent to your Tabularia account and brings skills for the editing jobs a writer actually asks for, from a developmental read to a query letter.
+[Tabularia](https://tabularia.app) is a writing studio for books, articles, and scripts, designed to help you manage the complexity of large projects with easy outlining, fast navigation, and custom timelines. Connect it to Grok Build and you have an editor who can read, recommend, and revise any part of your manuscript. Grok proposes changes in drafts that leave your own text untouched until you merge them, or edits your text directly when you ask, saving a snapshot of your work first. It can also add comments, notes, timeline markers, and images; set up your book's title page, chapters, and styles; and add design touches like drop caps and ornaments.
 
 ## Use it
 
@@ -24,8 +24,6 @@ Install Tabularia from the Grok Build Marketplace. The first time the agent reac
 | `nonfiction-read`       | "Does my argument hold?" "Is my proposal ready?"                            |
 | `article-edit`          | "Improve this blog post." "Is my headline working?"                         |
 | `screenplay-read`       | "Give me coverage." "Is my script formatted right?"                         |
-
-Your text stays as it is until you say otherwise. The agent puts its changes in a draft of its own, which you open in Tabularia beside your version and merge in whole, in part, or not at all. If you ask it to change your text directly, Tabularia takes a Snapshot first.
 
 ## Network and credentials
 
